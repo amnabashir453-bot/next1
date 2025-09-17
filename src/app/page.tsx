@@ -1,103 +1,116 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="min-h-screen flex flex-col">
+      {/* Hero Section */}
+      <header className="w-full py-12 text-center bg-gradient-to-r from-orange-600 to-white-600 text-black-500 shadow-md">
+        <h1 className="text-5xl font-extrabold">
+          <span className="bg-clip-text text-transparent bg-gradient-to-r from-yellow-700 to-green-500">
+            Creative Minds
+          </span>
+        </h1>
+        <p className="mt-4 text-lg">
+          Building Innovative Web Experiences with Next.js 15 + TailwindCSS
+        </p>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Intro Section */}
+      <section className="container mx-auto flex flex-col md:flex-row items-center justify-between px-6 py-16 gap-12 flex-1 bg-gray-50">
+        {/* Left Content */}
+        <div className="flex-1 space-y-6">
+          <h2 className="text-3xl font-bold">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-yellow-600 to-blue-400">
+              Modern
+            </span>{" "}
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-gray-500 to-pink-500">
+              Web Solutions
+            </span>
+          </h2>
+
+          <p className="text-lg leading-relaxed text-black-600">
+            Welcome to <strong>Creative Minds</strong>, a platform where design meets
+            innovation. Our mission is to craft simple, modern, and powerful
+            websites using Next.js and TailwindCSS.
+          </p>
+
+          {/* Buttons */}
+          <div className="flex gap-4">
+            <Link
+              href="/about"
+              className="px-6 py-2 rounded-lg bg-gradient-to-r from-yellow-600 to-green-400 text-black font-medium hover:opacity-90 transition"
+            >
+              About
+            </Link>
+            <a
+              href="#contact"
+              className="px-6 py-2 rounded-lg bg-gradient-to-r from-orange-700 to-gray-500 text-black font-medium hover:opacity-90 transition"
+            >
+              Contact Us
+            </a>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+
+        {/* Right Image */}
+        <div className="flex-1 flex justify-center">
+          <img
+            src="/ma.jpg"
+            alt="Creative Minds Website"
+            className="rounded-2xl shadow-2xl max-w-md w-full"
           />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        </div>
+      </section>
+
+      {/* Contact Us Section */}
+      <section
+        id="contact"
+        className="bg-blue-100 py-16 px-6 border-t border-green-700"
+      >
+        <div className="container mx-auto max-w-2xl text-center space-y-6">
+          <h2 className="text-3xl font-bold">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-green-700 to-emerald-700">
+              Get in Touch
+            </span>
+          </h2>
+          <p className="text-lg text-brown-700">
+            Have questions, feedback, or a project idea? Fill out the form below
+            and our team will get back to you shortly.
+          </p>
+
+          {/* Contact Form */}
+          <form className="flex flex-col gap-4 text-left">
+            <input
+              type="text"
+              placeholder="Your Name"
+              className="yellow-600"
+              required
+            />
+            <input
+              type="email"
+              placeholder="Your Email"
+              className="border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              required
+            />
+            <textarea
+              placeholder="Your Message"
+              rows={4}
+              className="border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              required
+            ></textarea>
+            <button
+              type="submit"
+              className="px-6 py-3 bg-blue-800 to-blue-500 font-medium rounded-lg hover:opacity-90 transition"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="w-full py-6 bg-skin- text-center text-sm text-white-700 mt-auto border-t border-green-500">
+        © 2025 Creative Minds. All rights reserved.
       </footer>
-    </div>
+    </main>
   );
 }
